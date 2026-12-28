@@ -1,4 +1,3 @@
-# ecommerce-sales-performance-analysis
 # E-Commerce Sales Performance Analysis
 
 ## Project Overview
@@ -81,9 +80,16 @@ The report includes:
 
 ## Project Documentation
 
+This two-page Power BI report analyzes e-commerce sales and profit from 2021 to 2025, including performance by sales channel and product. I prepared the data using SQL Server views and Power Query, then built DAX measures to compare results and track trends.
 Additional documentation is available in the `REPORT` folder.
 
 ## Key Business Findings
+From 2024, all regions, and all customer segments.
+- **Performance was flat.** Net revenue was $31.24M (down by 0.22%), while profit was $13.03M (up by 0.58%).
+- **Bigger discounts likely contributed to lower profit margins.** In November and December, discounts were about 32% and profit margin was about 31%, compared with margins of about 46–47% in most earlier months.
+- **Holiday revenue rose, but profit didn't.** November and December had much higher revenue than October, with about the same or slightly less profit.
+- **Two channels dominated.** Mobile App and Website brought in about 74% of net revenue.
+- **Three categories lead profit.** Electronics, Jewelry, and Home Appliances earned about 42% of it.
 
 *To be completed with verified findings from the analysis.*
 

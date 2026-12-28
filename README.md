@@ -46,7 +46,7 @@ Analyzes overall financial performance, including:
 - Net revenue by sales channel
 - Discount impact on profit margin
 
-![Sales Performance](REPORT/Sales-Performance.png)
+![Sales Performance](REPORT/Sales-Performance-Analysis.png)
 
 ### 3. Product Details
 
